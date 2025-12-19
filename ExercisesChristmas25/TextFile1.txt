@@ -1,0 +1,44 @@
+﻿Oppgaver:
+
+Quiz App
+
+Lag en enkel QuizApp og legg inn noen spørsmål. Brukeren får se ett og ett spørsmål, velger alternativ A, B eller C. Programmet sier riktig eller feil - og helt til slutt hvor mange riktige totalt. 
+eks: 
+Hva er 2+2? A) 2 B) 3 C) 4
+Hvilken by er norsk? A) Oslo B) Ohio C) Omaha
+Hvilken farge er ikke i den norske flagget? A) Rød B) Grønn C) Blå
+
+Interior Designer
+
+Du skal lage en app der du skal kunne dekorere huset ditt. Et hus har en del forskjellige rom man kan innrede eller dekorere. Brukeren skal få opp en meny der de skal kunne velge
+Construction - (valg sett inn ny dør, sett inn nytt vindu, legg fliser)
+Paint job
+Decorate (Sette inn potteplante, henge opp bilde)
+View house
+Når de har valgt hva de ønsker å gjøre (MERK to av menyen har undermenyer), er de nødt til å velge hvilket rom de ønsker å fikse på. Når de velger view house får de printet ut rommene i huset, og hvilke tilstand det er i. 
+Eks:
+Bathroom: Wallcolor: White, Tiles: None, Door: Old door, Decoration Items: Potted plant
+Bedroom:  Wallcolor: White, Tiles: None, Door: Old door,Decoration Items: Picture
+Office: Wallcolor: Pink, Tiles: None,Door: Old door, Decoration Items: None
+Kitchen: Wallcolor: White, Tiles: None, Door: New door, Decoration Items: None
+Livingroom: Wallcolor: White, Tiles: None,Door: Old door, Decoration Items: None
+Bibliotek
+
+Lag et biblioteksystem med bøker. Ulike bøker har ulike lånetider, feks 14, 10 eller 20 dager.
+Når man registrer et lån, angir man bok, låner (hvem / bruker) og dato. 
+Lag metoder for å liste ut hvilke bøker som:
+ikke er lånt ut
+er lånt ut og hvor fristen har gått ut
+er lånt ut men hvor fristen ikke har gått ut
+En person skal ha en metode ShowBooksAndDeadlines() som viser hvilke bøker som er lånt og når innleveringsfristen er.
+En bok skal også ha en metode som viser låntager og frist. 
+
+BONUS: Statens Vegvesen
+
+Gå til www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/finn-godkjent-verksted
+trykk Søk og deretter Lag rapport i CSV.
+Bruk csvjson.com til å konvertere CSV-filen til JSON.
+Lag en C# konsollapp som leser inn JSON-filen som en liste av objekter - hvor du lager klassen som trengs 
+(Tips til google søk: deserialize json C#)
+Lag en meny - brukeren skal kunne velge et fylke (se no.wikipedia.org/wiki/Norges_postnumre for mapping av postnr til fylke) og en eller flere godkjenninger. 
+Programmet skal liste opp alle verkstedene i valgte fylket som har de valgte godkjenningene.

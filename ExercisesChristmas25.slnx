@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ExercisesChristmas25/ExercisesChristmas25.csproj" />
+  <Project Path="InteriorDesign/InteriorDesign.csproj" Id="0cdd8a42-0b29-4275-9191-3f549c2e2480" />
+  <Project Path="Library/Library.csproj" Id="eac10f91-6324-4e0f-ac4b-3b05aa40b23a" />
+  <Project Path="QuizApp/QuizApp.csproj" Id="03e06cf3-f8af-428e-b230-c652b146078a" />
+</Solution>
